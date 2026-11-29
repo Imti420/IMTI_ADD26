@@ -1,10 +1,10 @@
 {
   "version": 1,
   "intervalMinutes": 45,
-  "lastStartedAt": "2026-11-29T02:05:34.868Z",
-  "lastCompletedAt": "2026-11-29T02:17:28.190Z",
+  "lastStartedAt": "2026-11-29T10:21:49.510Z",
+  "lastCompletedAt": "2026-11-29T10:34:30.933Z",
   "lastStatus": "completed",
-  "cycleId": "cyc-2026-11-29T02:05:34.868Z",
-  "cursor": 6880,
+  "cycleId": "cyc-2026-11-29T10:21:49.510Z",
+  "cursor": 6960,
   "note": "Discovery only. No admission date was extracted or published by this cycle."
 }
