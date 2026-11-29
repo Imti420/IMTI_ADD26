@@ -21747,5 +21747,31 @@
     "universityId": "jnu",
     "shortName": "JnU",
     "downloaded": false
+  },
+  {
+    "url": "http://admissions.northsouth.edu/undergraduate_requirement",
+    "foundOn": "https://www.northsouth.edu/",
+    "foundAt": "2026-11-29T18:55:32.165Z",
+    "title": "Undergraduate Admission Requirements",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "nsu:http://admissions.northsouth.edu/undergraduate_requirement",
+    "universityId": "nsu",
+    "shortName": "NSU",
+    "downloaded": false
+  },
+  {
+    "url": "https://admissions.northsouth.edu/undergraduate_requirement",
+    "foundOn": "https://www.northsouth.edu/",
+    "foundAt": "2026-11-29T18:55:34.010Z",
+    "title": "Undergraduate Admission",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "nsu:https://admissions.northsouth.edu/undergraduate_requirement",
+    "universityId": "nsu",
+    "shortName": "NSU",
+    "downloaded": false
   }
 ]
