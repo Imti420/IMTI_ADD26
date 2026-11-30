@@ -21773,5 +21773,18 @@
     "universityId": "nsu",
     "shortName": "NSU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/revised-examination-schedule-postponed-examination",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-11-30T01:13:09.167Z",
+    "title": "Revised Examination Schedule of Postponed Examination",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/revised-examination-schedule-postponed-examination",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
   }
 ]
