@@ -23866,5 +23866,83 @@
     "universityId": "bup",
     "shortName": "BUP",
     "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/admission-fees-payment-of-msc-in-textile-engineering-msc-in-sustainability-in-textiles-msc-in-fashion-merchandising-and-retailing-program-session-2027",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-12-09T07:14:30.332Z",
+    "title": "Admission Fees Payment of MSc in Textile Engineering/ MSc in Sustainability in Textiles/ MSc in Fashion Merchandising and Retailing Program Session: 2027",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/admission-fees-payment-of-msc-in-textile-engineering-msc-in-sustainability-in-textiles-msc-in-fashion-merchandising-and-retailing-program-session-202",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1884075097062650.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-09T07:15:05.737Z",
+    "title": "List of Finally Selected Applicants for Admission of PGDM &amp; CIM Program (1st Level) - 251 Semester 2026-12-09",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1884075097062650.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/d29eead70fea5c1f7322d9292c6522ff.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-09T07:19:43.170Z",
+    "title": "নিয়োগ বিজ্ঞপ্তি (শিক্ষক)",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/d29eead70fea5c1f7322d9292c6522ff.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/49db2c6755d302781b2e31887c174abc.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-09T07:19:43.170Z",
+    "title": "NOC of Najmun Nahar, Department of Drawing and Painting",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/49db2c6755d302781b2e31887c174abc.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/a7283cbb23ac04edd4ae6aed92aa65d8.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-09T07:19:43.170Z",
+    "title": "Office Order of Arnisha Akhter, Department of Computer Science & Engineering",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/a7283cbb23ac04edd4ae6aed92aa65d8.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/c558b8ea7f33b9abb66b0860e546b49e.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-09T07:19:43.170Z",
+    "title": "Office Order of Dr. G. M Tariqul Islam, Department of Philosophy",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/c558b8ea7f33b9abb66b0860e546b49e.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
