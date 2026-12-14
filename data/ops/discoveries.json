@@ -24763,5 +24763,57 @@
     "universityId": "butex",
     "shortName": "BUTEX",
     "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/d2f4b4bd3a61f21ff37bbf182a6fa19a.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-14T06:43:29.586Z",
+    "title": "NOC of Dr. Md. Mohiuddin, Department of Management Studies",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/d2f4b4bd3a61f21ff37bbf182a6fa19a.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/faabfd257dce92e08a47c98143df0620.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-14T06:43:29.586Z",
+    "title": "Office Order of Dr. Mohammad Khirul Islam, Department of Islamic Studies",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/faabfd257dce92e08a47c98143df0620.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/d0fcdfdcc0ac46b2b044cce8381794b4.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-14T06:43:29.586Z",
+    "title": "Office Order of Dr.Muhammad Rezaul Hossain, Department of Islamic Studies",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/d0fcdfdcc0ac46b2b044cce8381794b4.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/6301bc09dde5649e4df9b182e9deeaa2.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-14T06:43:29.586Z",
+    "title": "Office Order of Dr. Mohammad Khirul Islam, Department of Islamic Studies",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/6301bc09dde5649e4df9b182e9deeaa2.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
