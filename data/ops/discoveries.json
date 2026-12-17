@@ -25166,5 +25166,70 @@
     "universityId": "uftb",
     "shortName": "UFTB",
     "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_2027.pdf",
+    "foundOn": "https://hstu.ac.bd/page/single_notice/type/c/id/1534",
+    "foundAt": "2026-12-17T07:35:17.393Z",
+    "title": "Click Here To Download",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/admission_2027/admission_circular_2027.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/registration/1884788862845236.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T07:41:02.193Z",
+    "title": "Course registration fee notice MDM Program (5th Batch, 2027) 2026-12-16",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/registration/1884788862845236.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/registration/1884788436803088.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-17T07:41:02.193Z",
+    "title": "Course registration and Re-registration fee notice PGDM/CIM Program (251 Semester, 1st and 3rd Level) 2026-12-15",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/registration/1884788436803088.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/eco-class-start-2",
+    "foundOn": "https://neu.ac.bd/feed",
+    "foundAt": "2026-12-17T07:46:42.897Z",
+    "title": "অর্থনীতি বিভাগের ক্লাস শুরুর বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/eco-class-start-2",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/winter-vacation-2",
+    "foundOn": "https://neu.ac.bd/feed",
+    "foundAt": "2026-12-17T07:46:42.897Z",
+    "title": "শীতকালীন অবকাশ উপলক্ষ্যে ছুটি বর্ধিতকরণ সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/winter-vacation-2",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
   }
 ]
