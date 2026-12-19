@@ -25634,5 +25634,18 @@
     "universityId": "duet",
     "shortName": "DUET",
     "downloaded": false
+  },
+  {
+    "url": "https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "foundOn": "https://result.ewubd.edu/",
+    "foundAt": "2026-12-19T07:46:42.015Z",
+    "title": "View",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "ewu:https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "universityId": "ewu",
+    "shortName": "EWU",
+    "downloaded": false
   }
 ]
