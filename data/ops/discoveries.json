@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://jnu.ac.bd/assets/notice/502366c0349dfb8eb92fbffe409ddf3d.pdf",
-    "foundOn": "https://jnu.ac.bd/newsite/noticeview/1",
-    "foundAt": "2026-11-04T23:55:46.573Z",
-    "title": "২০২৫-২০২৬ অর্থবছরে রাজস্ব খাতভুক্ত উপবৃত্তি প্রদান সংক্রান্ত বিজ্ঞপ্তি",
-    "kind": "pdf",
-    "score": 10,
-    "sameSite": true,
-    "id": "jnu:https://jnu.ac.bd/assets/notice/502366c0349dfb8eb92fbffe409ddf3d.pdf",
-    "universityId": "jnu",
-    "shortName": "JnU",
-    "downloaded": false
-  },
-  {
     "url": "https://jnu.ac.bd/newsite/noticeview/1",
     "foundOn": "https://www.jnu.ac.bd/",
     "foundAt": "2026-11-04T23:55:46.580Z",
@@ -25997,6 +25984,19 @@
     "id": "iau:https://iau.edu.bd/wp-content/uploads/2026/12/exm1026.pdf",
     "universityId": "iau",
     "shortName": "IAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.aust.edu/notice/3544",
+    "foundOn": "https://www.aust.edu/",
+    "foundAt": "2026-12-23T22:17:38.375Z",
+    "title": "সমাবর্তনে অংশগ্রহণকারীদের জন্য জরুরি বিজ্ঞপ্তি (নি...",
+    "kind": "page",
+    "score": 8,
+    "sameSite": true,
+    "id": "aust:https://www.aust.edu/notice/3544",
+    "universityId": "aust",
+    "shortName": "AUST",
     "downloaded": false
   }
 ]
