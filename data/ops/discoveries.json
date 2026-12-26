@@ -1,44 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notice/273_2024.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "অস্থায়ী ছাত্র হলের অফিস বিজ্ঞপ্তি (সংশোধিত)",
-    "kind": "pdf",
-    "score": 14,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/273_2024.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.rub.ac.bd/assets/files/notices/273_2024.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/273_2024.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
-    "url": "https://www.rub.ac.bd/assets/files/notice/272_2039.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "অস্থায়ী ছাত্র হলের অফিস বিজ্ঞপ্তি",
-    "kind": "pdf",
-    "score": 10,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/272_2039.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notices/272_2039.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T23:56:25.627Z",
@@ -25997,6 +25958,45 @@
     "id": "bmu-med:https://www.bmu.ac.bd/notice/2049?from=all",
     "universityId": "bmu-med",
     "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "foundOn": "https://web.iiuc.ac.bd/home/test-result",
+    "foundAt": "2026-12-26T14:54:50.682Z",
+    "title": "Click for download",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "iiuc:https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "universityId": "iiuc",
+    "shortName": "IIUC",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "foundOn": "https://www.iu.ac.bd/",
+    "foundAt": "2026-12-26T14:56:18.790Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://www.iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
+    "downloaded": false
+  },
+  {
+    "url": "https://iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "foundOn": "https://iu.ac.bd/index.php/site/notice/Mg==",
+    "foundAt": "2026-12-26T14:56:20.130Z",
+    "title": "VIEW",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "iu:https://iu.ac.bd/public/images/notice/552021119d2c1c4b291fde80110c2068.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
     "downloaded": false
   }
 ]
