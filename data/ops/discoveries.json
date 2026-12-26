@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/277_2035.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/277_2035.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/273_2024.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T23:56:25.627Z",
@@ -25997,6 +25984,19 @@
     "id": "iu:https://iu.ac.bd/public/images/notice/bb8f547ab472ac223ffa81215d00a809.pdf",
     "universityId": "iu",
     "shortName": "IU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2049?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-26T08:16:40.196Z",
+    "title": "26 Dec 2026 জানুয়ারী ২০২৭ ইং সেশনে এফসিপিএস (সাব- স্পেশালিটি) ভর্তি বিজ্ঞপ্তি সার্জারী অনুষদ। NEW",
+    "kind": "page",
+    "score": 20,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2049?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
     "downloaded": false
   }
 ]
