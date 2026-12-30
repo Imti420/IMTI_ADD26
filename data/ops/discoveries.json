@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notice/239_2017.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "ভর্তি বিজ্ঞপ্তি, অর্থনীতি বিভাগ (শিক্ষাবর্ষ: 2023-24)",
-    "kind": "pdf",
-    "score": 22,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notice/239_2017.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notices/239_2017.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T23:56:25.627Z",
@@ -25997,6 +25984,19 @@
     "id": "cmu:https://www.cmu.edu.bd/news-events-notices/359",
     "universityId": "cmu",
     "shortName": "CMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/flashnews/1886010443826976.pdf",
+    "foundOn": "https://www.bou.ac.bd/NoticeBoard/Admission",
+    "foundAt": "2026-12-30T18:09:26.285Z",
+    "title": "বেগম খালেদা জিয়ার মাজারে বাউবি উপাচার্যের শ্রদ্ধা নিবেদন, রুহের মাগফিরাত কামনায় দোয়া মাহফিল",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/flashnews/1886010443826976.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
     "downloaded": false
   }
 ]
