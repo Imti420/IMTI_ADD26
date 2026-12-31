@@ -1,18 +1,5 @@
 [
   {
-    "url": "https://www.rub.ac.bd/assets/files/notices/234_2024.pdf",
-    "foundOn": "https://www.rub.ac.bd/",
-    "foundAt": "2026-11-04T23:56:25.627Z",
-    "title": "Read More",
-    "kind": "pdf",
-    "score": 6,
-    "sameSite": true,
-    "id": "rub:https://www.rub.ac.bd/assets/files/notices/234_2024.pdf",
-    "universityId": "rub",
-    "shortName": "RUB",
-    "downloaded": false
-  },
-  {
     "url": "https://www.rub.ac.bd/assets/files/notice/232_2048.pdf",
     "foundOn": "https://www.rub.ac.bd/",
     "foundAt": "2026-11-04T23:56:25.627Z",
@@ -25997,6 +25984,19 @@
     "id": "duet:https://www.duet.ac.bd/storage/notice/2026/Dec/2026-12-31_1798696207_183.pdf",
     "universityId": "duet",
     "shortName": "DUET",
+    "downloaded": false
+  },
+  {
+    "url": "https://prstu.ac.bd/notice_document/ILC_RECRUIT_V01.pdf",
+    "foundOn": "https://www.prstu.ac.bd/",
+    "foundAt": "2026-12-31T19:32:18.318Z",
+    "title": "বিশ্ববিদ্যালয়ে স্থাপিত ইন্টারন্যাশনাল ল্যাঙ্গুয়েজ সেন্টারে বিভিন্ন পদে নিয়োগ বিজ্ঞপ্তি (৩১-১২-২০২৬)",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "prstu:https://prstu.ac.bd/notice_document/ILC_RECRUIT_V01.pdf",
+    "universityId": "prstu",
+    "shortName": "PRSTU",
     "downloaded": false
   }
 ]
